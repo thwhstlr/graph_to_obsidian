@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "python",
+      "label": "Python",
+      "file_type": "concept",
+      "source_file": "programming.md",
+      "community": 0,
+      "norm_label": "python"
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "file_type": "concept",
+      "source_file": "programming.md",
+      "community": 0,
+      "norm_label": "rust"
+    },
+    {
+      "id": "graphql",
+      "label": "GraphQL",
+      "file_type": "concept",
+      "source_file": "api-design.md",
+      "community": 1,
+      "norm_label": "graphql"
+    },
+    {
+      "id": "obsidian",
+      "label": "Obsidian",
+      "file_type": "concept",
+      "source_file": "tools.md",
+      "community": 2,
+      "norm_label": "obsidian"
+    },
+    {
+      "id": "markdown",
+      "label": "Markdown",
+      "file_type": "concept",
+      "source_file": "tools.md",
+      "community": 2,
+      "norm_label": "markdown"
+    },
+    {
+      "id": "sqlite",
+      "label": "SQLite",
+      "file_type": "concept",
+      "source_file": "databases.md",
+      "community": 3,
+      "norm_label": "sqlite"
+    },
+    {
+      "id": "python_dup",
+      "label": "python (Programming Language)",
+      "file_type": "concept",
+      "source_file": "other.md",
+      "community": 0,
+      "norm_label": "python"
+    }
+  ],
+  "links": [
+    {
+      "source": "python",
+      "target": "rust",
+      "relation": "semantically_similar_to"
+    },
+    {
+      "source": "python",
+      "target": "graphql",
+      "relation": "references"
+    },
+    {
+      "source": "obsidian",
+      "target": "markdown",
+      "relation": "calls"
+    },
+    {
+      "source": "rust",
+      "target": "sqlite",
+      "relation": "shares_data_with"
+    }
+  ]
+}
